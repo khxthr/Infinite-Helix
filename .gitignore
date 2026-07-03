@@ -1,0 +1,51 @@
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python cache and temporary files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+
+# Node/Frontend dependencies and builds
+node_modules/
+dist/
+build/
+out/
+.next/
+
+# IDEs and OS metadata
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Project specific generated files and directories
+runs/
+outputs/
+results/
+tiles/
+logs/
+*.log
+
+# Backend specific upload and log directories
+infinite-helix/uploads/
+infinite-helix/backend/uploads/
+infinite-helix/backend/logs/
+
+# Machine Learning models and datasets (excluded as per user instruction)
+infinite-helix/backend/models/
