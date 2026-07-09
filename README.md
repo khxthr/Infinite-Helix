@@ -5,7 +5,6 @@
 ![Python](https://img.shields.io/badge/Python-3.11+-blue.svg)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.104+-green.svg)
 ![AI](https://img.shields.io/badge/AI-spaCy%20%2B%20ML-purple.svg)
-![License](https://img.shields.io/badge/License-MIT-yellow.svg)
 
 **Intelligent medical report analysis platform powered by AI**
 
@@ -548,12 +547,6 @@ Contributions are welcome! Please follow these guidelines:
 - Add docstrings to functions
 - Write unit tests for new features
 - Update documentation
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
 
 ---
 
